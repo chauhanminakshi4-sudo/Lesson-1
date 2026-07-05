@@ -1,0 +1,5 @@
+print("Hello World")
+print("I am Shreya Shekhawat")
+print("I enjoy coding, reading, singing and painting ")
+print("I am going to highschool")
+print("I like to eat pasta")
